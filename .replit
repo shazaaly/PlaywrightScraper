@@ -1,2 +1,35 @@
+modules = ["python-3.11"]
 [agent]
 expertMode = true
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[nix]
+channel = "stable-25_05"
+packages = ["nss", "nspr", "dbus", "atk", "cairo", "pango", "glib", "gtk3", "libdrm", "expat", "mesa", "alsa-lib", "cups", "libxkbcommon", "libGL", "libglvnd", "wayland", "xorg.libX11", "xorg.libXcomposite", "xorg.libXdamage", "xorg.libXfixes", "xorg.libXrandr"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Web Scraper Server"
+
+[[workflows.workflow]]
+name = "Web Scraper Server"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python run_server.py"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
