@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "exported_at": "2025-08-26T10:20:03.059820",
+    "total_items": 1,
+    "format": "json"
+  },
+  "data": [
+    {
+      "url": "https://www.notion.so/Q-A-interview-256ac25222fa806993e0dcc38cc6307e",
+      "selector": "p",
+      "index": 0,
+      "timestamp": 29619.895903432,
+      "text": "By continuing, you acknowledge that you understand and agree to the Terms & Conditions and Privacy Policy",
+      "html": "By continuing, you acknowledge that you understand and agree to the <a href=\"https://www.notion.so/notion/Terms-and-Privacy-28ffdd083dc3473e9c2da6ec011b58ac\" style=\"display: inline; color: rgba(70, 68, 64, 0.45); text-decoration: underline; user-select: auto; cursor: pointer;\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"notion-link-blue\">Terms &amp; Conditions</a> and <a href=\"https://www.notion.so/3468d120cf614d4c9014c09f6adc9091\" style=\"display: inline; color: rgba(70, 68, 64, 0.45); text-decoration: underline; user-select: auto; cursor: pointer;\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"notion-link-blue\">Privacy Policy</a>",
+      "attributes": {
+        "style": "margin-bottom: 0px;"
+      }
+    }
+  ]
+}
